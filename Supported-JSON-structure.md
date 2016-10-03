@@ -1,6 +1,6 @@
 BloodLineJS draws family trees based on json objects. It requires the following object structure. 
 
-<
+
     {
         "ID": "String",
         "FullName": "String",
@@ -14,4 +14,3 @@ BloodLineJS draws family trees based on json objects. It requires the following 
           "ID": "String"
       }]
     }
->
